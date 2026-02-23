@@ -1,0 +1,30 @@
+/* Container to center the tiles */
+.letter-grid {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+/* The Tiles */
+.tile {
+  width: 50px;
+  height: 50px;
+  background-color: #24b6f7;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  box-shadow: 0 4px #1a89bb; /* The "3D" bottom edge */
+  text-transform: uppercase;
+  transition: transform 0.1s;
+}
+
+/* Optional: Slight push-down effect when hovering */
+.tile:hover {
+  transform: translateY(2px);
+  box-shadow: 0 2px #1a89bb;
+}
